@@ -1,0 +1,8 @@
+
+python 'Step1-Train.py'   --num_layers 4 --scaler_type_x="MinMax" --scaler_type_y="RobustScaler"   --do_log True   --weight_name_save="Run01_L4_n_256_batch_32_lr_rate_5e-3/"  --weight_name_load="" --n_hidden 256  --n_batch 32 --lr_rate 5e-3 --numEpochs 1000 --reuse_weights False
+python 'Step2-Compare.py' --num_layers 4 --scaler_type_x="MinMax" --scaler_type_y="RobustScaler"   --do_log True   --weight_name_load="Run01_L4_n_256_batch_32_lr_rate_5e-3/"  --save_folder_results="Run01_X_MinMax_Y_RobustScaler_log_True_" 
+python 'Step2-Compare.py' --num_layers 4 --scaler_type_x="MinMax" --scaler_type_y="RobustScaler"   --do_log False  --weight_name_load="Run01_L4_n_256_batch_32_lr_rate_5e-3/"  --save_folder_results="Run01_X_MinMax_Y_RobustScaler_log_False_"
+python 'Step2-Compare.py' --num_layers 4 --scaler_type_x="MinMax" --scaler_type_y="StandardScaler" --do_log False  --weight_name_load="Run01_L4_n_256_batch_32_lr_rate_5e-3/"  --save_folder_results="Run01_X_MinMax_Y_StandardScaler_log_False_"
+python 'Step2-Compare.py' --num_layers 4 --scaler_type_x="MinMax" --scaler_type_y="StandardScaler" --do_log True   --weight_name_load="Run01_L4_n_256_batch_32_lr_rate_5e-3/"  --save_folder_results="Run01_X_MinMax_Y_StandardScaler_log_True_"
+python 'Step2-Compare.py' --num_layers 4 --scaler_type_x="MinMax" --scaler_type_y="MinMax"         --do_log True   --weight_name_load="Run01_L4_n_256_batch_32_lr_rate_5e-3/"  --save_folder_results="Run01_X_MinMax_Y_MinMax_log_True_"
+python 'Step2-Compare.py' --num_layers 4 --scaler_type_x="MinMax" --scaler_type_y="MinMax"          --do_log False  --weight_name_load="Run01_L4_n_256_batch_32_lr_rate_5e-3/"  --save_folder_results="Run01_X_MinMax_Y_MinMax_log_False_"
