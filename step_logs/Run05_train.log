@@ -1,0 +1,3577 @@
+[H[2J[3J
+rawdata_folder=/home/dynamicnanophotonic/prj_dimer/RawTrainData_2NPs_PygeneratedCode, 
+matFile=2026-03-23 all_matlab_5650.mat, 
+type_weights=, 
+reuse_weights=False, 
+save_folder=/home/dynamicnanophotonic/prj_dimer/2026-03-23_train_dimer_5650ta/step1_wb/,
+load_folder=/home/dynamicnanophotonic/prj_dimer/2026-03-23_train_dimer_5650ta/step1_wb/, 
+weight_name_save=Run05_L3_H80_n_batch64_lr_rate0.01_none_none_log_log10/, 
+weight_name_load=, 
+n_batch=64, 
+numEpochs=1000, 
+lr_rate=0.01,
+lr_decay=0.99, 
+num_layers=3, 
+n_hidden=80, 
+percent_val=0.25,
+scaler_type_x=none, 
+scaler_type_y=none, 
+do_log=log10
+
+
+Raw_XY shapes: (5650, 6), (5650, 80)
+Train shapes: (4237, 6), (4237, 80)
+Test shapes: (706, 6), (706, 80)
+Val shapes: (707, 6), (707, 80)
+
+ do_log=log10
+train_Y_log shape: (4237, 80), val_Y_log shape: (707, 80), test_Y_log shape: (706, 80)
+train_Y_log sample: [3.04218648 3.06497865 3.10089868 3.14844425 3.20285357 3.25765003
+ 3.30685981 3.34632749 3.37392644 3.3891891  3.39280562 3.38617801
+ 3.37106264 3.3492887  3.32254677 3.29225649 3.25952327 3.22517734
+ 3.18986391 3.1541389  3.11852878 3.08353451 3.04958705 3.01698376
+ 2.98584262 2.95610072 2.92756181 2.89997528 2.87311767 2.84685034
+ 2.82113908 2.79603594 2.77163489 2.74801937 2.72521972 2.70319313
+ 2.68182983 2.66098072 2.64049512 2.6202563  2.60020492 2.58034544
+ 2.56073554 2.54146293 2.5226165  2.50425928 2.4864099  2.4690363
+ 2.4520622  2.43538372 2.41889124 2.4024912  2.38612316 2.36976926
+ 2.35345468 2.33724004 2.32120741 2.30544313 2.29002047 2.27498545
+ 2.26034811 2.24608056 2.23212164 2.21838703 2.20478262 2.19121867
+ 2.17762263 2.16394882 2.15018386 2.1363475  2.12248907 2.10868016
+ 2.09500469 2.08154754 2.06838332 2.05556665 2.04312511 2.03105573
+ 2.01932534 2.00787444], val_Y_log sample: [3.73125749 3.7486705  3.77916016 3.82204152 3.87498159 3.93395164
+ 3.99403885 4.05056541 4.09986926 4.13955802 4.16840219 4.18608941
+ 4.19297588 4.18988496 4.17795627 4.15853088 4.13305623 4.10299913
+ 4.06976206 4.03460559 3.99858562 3.96251544 3.92695916 3.89225604
+ 3.85856701 3.82593092 3.79431776 3.76367008 3.7339293  3.70504775
+ 3.67699024 3.64972952 3.62323983 3.59749138 3.57244741 3.5480641
+ 3.52429291 3.50108441 3.47839224 3.45617654 3.43440585 3.41305741
+ 3.3921159  3.37157115 3.35141517 3.33163943 3.31223276 3.29318019
+ 3.27446305 3.25605993 3.23794845 3.22010725 3.20251786 3.18516604
+ 3.16804242 3.15114234 3.13446489 3.11801151 3.10178429 3.08578427
+ 3.07001013 3.05445732 3.03911786 3.02398068 3.00903253 2.99425914
+ 2.97964668 2.96518295 2.95085849 2.93666721 2.92260657 2.90867739
+ 2.89488316 2.88122911 2.86772107 2.85436436 2.84116273 2.82811753
+ 2.8152273  2.8024875 ], test_Y_log sample: [3.6561227  3.67396029 3.70357412 3.74331909 3.78898863 3.83520032
+ 3.87714309 3.91152109 3.93667918 3.95239216 3.95965042 3.96049188
+ 3.95774703 3.95452701 3.95342433 3.9556807  3.96077418 3.96669861
+ 3.97075394 3.97039469 3.96380326 3.95012377 3.92944911 3.90266714
+ 3.87122661 3.83684993 3.80122137 3.76570535 3.73116758 3.69795157
+ 3.6660037  3.63507938 3.60494058 3.57547825 3.54673797 3.51886693
+ 3.49202294 3.46629005 3.44163376 3.41790765 3.39490125 3.3724053
+ 3.35026866 3.32842928 3.30691317 3.28580662 3.26521361 3.24521314
+ 3.22582922 3.20702091 3.18869293 3.17072118 3.152984   3.13539007
+ 3.11789594 3.1005102  3.08328469 3.06629638 3.04962483 3.03333093
+ 3.01744157 3.00194332 2.98678555 2.97189157 2.95717447 2.94255396
+ 2.92797066 2.91339538 2.89883223 2.88431546 2.86990124 2.85565599
+ 2.84164369 2.82791417 2.81449439 2.80138406 2.78855586 2.77596005
+ 2.76353236 2.75120364]
+eps_train: 1e-06, eps_val: 1e-06, eps_test: 1e-06
+train_Y_log min: -0.7448413192098129, max: 4.990814679828572, mean: 2.824061249474902, std: 0.9493840148705128
+val_Y_log min: -0.7332764237131025, max: 5.04361610045287, mean: 2.8123503442263793, std: 0.9425966259673167
+test_Y_log min: -0.6761088965261078, max: 4.988686161356558, mean: 2.7998091601457245, std: 0.9149180290431997
+		======== Training started ========
+
+======== MODEL SUMMARY ========
+Layer 1: input=6, output=80, params=560
+Layer 2: input=80, output=80, params=6,480
+Layer 3: input=80, output=80, params=6,480
+Layer 4: input=80, output=80, params=6,480
+Total trainable parameters: 20,000
+Input features: 6, Output features: 80
+ ================================
+
+
+Epoch 1:   0%|          | 0/67 [00:00<?, ?it/s]
+                                               
+	Batch-level averages (66):	Avg MSE: 1.341131	Avg Weighted MSE: 3.538390
+	Validation loss averages:	Avg MSE: 0.3417568	Avg Weighted MSE: 0.8892376
+Epoch 1: 	train_loss=1.4129025, 	val_loss=0.3443882, 	best_val_loss=inf
+	diff Val_loss = inf
+
+Epoch 2:   0%|          | 0/67 [00:00<?, ?it/s]
+                                               
+	Batch-level averages (66):	Avg MSE: 0.469844	Avg Weighted MSE: 1.214299
+	Validation loss averages:	Avg MSE: 0.6309729	Avg Weighted MSE: 1.5521015
+Epoch 2: 	train_loss=0.4716675, 	val_loss=0.6323994, 	best_val_loss=0.3443882
+	Patience counter: 1/20
+
+Epoch 3:   0%|          | 0/67 [00:00<?, ?it/s]
+                                               
+	Batch-level averages (66):	Avg MSE: 0.320997	Avg Weighted MSE: 0.815870
+	Validation loss averages:	Avg MSE: 0.2396601	Avg Weighted MSE: 0.6102580
+Epoch 3: 	train_loss=0.3221678, 	val_loss=0.2401807, 	best_val_loss=0.3443882
+	diff Val_loss = 1.04e-01
+
+Epoch 4:   0%|          | 0/67 [00:00<?, ?it/s]
+                                               
+	Batch-level averages (66):	Avg MSE: 0.290226	Avg Weighted MSE: 0.738432
+	Validation loss averages:	Avg MSE: 0.5450931	Avg Weighted MSE: 1.3495525
+Epoch 4: 	train_loss=0.2907780, 	val_loss=0.5456104, 	best_val_loss=0.2401807
+	Patience counter: 1/20
+
+Epoch 5:   0%|          | 0/67 [00:00<?, ?it/s]
+                                               
+	Batch-level averages (66):	Avg MSE: 0.239933	Avg Weighted MSE: 0.610438
+	Validation loss averages:	Avg MSE: 0.1610459	Avg Weighted MSE: 0.4089343
+Epoch 5: 	train_loss=0.2402449, 	val_loss=0.1612660, 	best_val_loss=0.2401807
+	diff Val_loss = 7.89e-02
+
+Epoch 6:   0%|          | 0/67 [00:00<?, ?it/s]
+                                               
+	Batch-level averages (66):	Avg MSE: 0.227334	Avg Weighted MSE: 0.583119
+	Validation loss averages:	Avg MSE: 0.0940485	Avg Weighted MSE: 0.2227391
+Epoch 6: 	train_loss=0.2275786, 	val_loss=0.0941933, 	best_val_loss=0.1612660
+	diff Val_loss = 6.71e-02
+
+Epoch 7:   0%|          | 0/67 [00:00<?, ?it/s]
+                                               
+	Validation loss averages:	Avg MSE: 0.2820341	Avg Weighted MSE: 0.7438759
+Epoch 7: 	train_loss=0.1942178, 	val_loss=0.2822560, 	best_val_loss=0.0941933
+	Patience counter: 1/20
+
+Epoch 8:   0%|          | 0/67 [00:00<?, ?it/s]
+                                               
+	Validation loss averages:	Avg MSE: 0.1496301	Avg Weighted MSE: 0.3715121
+Epoch 8: 	train_loss=0.1847280, 	val_loss=0.1498629, 	best_val_loss=0.0941933
+	Patience counter: 2/20
+
+Epoch 9:   0%|          | 0/67 [00:00<?, ?it/s]
+                                               
+	Validation loss averages:	Avg MSE: 0.1093676	Avg Weighted MSE: 0.2835189
+Epoch 9: 	train_loss=0.1653557, 	val_loss=0.1095497, 	best_val_loss=0.0941933
+	Patience counter: 3/20
+
+Epoch 10:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+	Validation loss averages:	Avg MSE: 0.2560560	Avg Weighted MSE: 0.6871256
+Epoch 10: 	train_loss=0.1526273, 	val_loss=0.2562944, 	best_val_loss=0.0941933
+	Patience counter: 4/20
+
+Epoch 11:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+	Batch-level averages (66):	Avg MSE: 0.127965	Avg Weighted MSE: 0.332235
+	Validation loss averages:	Avg MSE: 0.1317067	Avg Weighted MSE: 0.3263455
+Epoch 11: 	train_loss=0.1281961, 	val_loss=0.1319604, 	best_val_loss=0.0941933
+	Patience counter: 5/20
+
+Epoch 12:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+
+Epoch 13:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+
+Epoch 14:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+
+Epoch 15:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+
+Epoch 16:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+	Batch-level averages (66):	Avg MSE: 0.098075	Avg Weighted MSE: 0.253900
+
+Epoch 17:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+
+Epoch 18:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+
+Epoch 19:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+
+Epoch 20:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+
+Epoch 21:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+	Batch-level averages (66):	Avg MSE: 0.079141	Avg Weighted MSE: 0.204961
+	Validation loss averages:	Avg MSE: 0.1291627	Avg Weighted MSE: 0.3429294
+Epoch 21: 	train_loss=0.0792113, 	val_loss=0.1292420, 	best_val_loss=0.0941933
+	Patience counter: 6/20
+
+Epoch 22:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+
+Epoch 23:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+
+Epoch 24:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+
+Epoch 25:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+
+Epoch 26:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+	Batch-level averages (66):	Avg MSE: 0.065043	Avg Weighted MSE: 0.168377
+
+Epoch 27:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+
+Epoch 28:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+
+Epoch 29:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+
+Epoch 30:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+
+Epoch 31:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+	Batch-level averages (66):	Avg MSE: 0.055701	Avg Weighted MSE: 0.144590
+
+Epoch 32:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+
+Epoch 33:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+
+Epoch 34:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+
+Epoch 35:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+
+Epoch 36:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+	Batch-level averages (66):	Avg MSE: 0.049202	Avg Weighted MSE: 0.127654
+
+Epoch 37:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+
+Epoch 38:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+
+Epoch 39:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+
+Epoch 40:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+
+Epoch 41:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+	Batch-level averages (66):	Avg MSE: 0.045457	Avg Weighted MSE: 0.118095
+	Validation loss averages:	Avg MSE: 0.0206809	Avg Weighted MSE: 0.0545110
+Epoch 41: 	train_loss=0.0454864, 	val_loss=0.0207068, 	best_val_loss=0.0941933
+	diff Val_loss = 7.35e-02
+
+Epoch 42:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+
+Epoch 43:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+
+Epoch 44:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+
+Epoch 45:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+
+Epoch 46:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+	Batch-level averages (66):	Avg MSE: 0.039426	Avg Weighted MSE: 0.102419
+
+Epoch 47:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+
+Epoch 48:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+
+Epoch 49:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+
+Epoch 50:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+
+Epoch 51:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+	Batch-level averages (66):	Avg MSE: 0.036331	Avg Weighted MSE: 0.094529
+
+Epoch 52:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+
+Epoch 53:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+
+Epoch 54:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+
+Epoch 55:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+
+Epoch 56:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+	Batch-level averages (66):	Avg MSE: 0.032999	Avg Weighted MSE: 0.085999
+
+Epoch 57:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+
+Epoch 58:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+
+Epoch 59:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+
+Epoch 60:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+
+Epoch 61:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+	Batch-level averages (66):	Avg MSE: 0.027127	Avg Weighted MSE: 0.070711
+	Validation loss averages:	Avg MSE: 0.0115625	Avg Weighted MSE: 0.0303293
+Epoch 61: 	train_loss=0.0271614, 	val_loss=0.0115923, 	best_val_loss=0.0207068
+	diff Val_loss = 9.11e-03
+
+Epoch 62:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+
+Epoch 63:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+
+Epoch 64:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+
+Epoch 65:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+
+Epoch 66:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+	Batch-level averages (66):	Avg MSE: 0.024728	Avg Weighted MSE: 0.064601
+
+Epoch 67:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+
+Epoch 68:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+
+Epoch 69:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+
+Epoch 70:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+
+Epoch 71:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+	Batch-level averages (66):	Avg MSE: 0.022240	Avg Weighted MSE: 0.058212
+
+Epoch 72:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+
+Epoch 73:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+
+Epoch 74:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+
+Epoch 75:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+
+Epoch 76:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+	Batch-level averages (66):	Avg MSE: 0.020420	Avg Weighted MSE: 0.053662
+
+Epoch 77:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+
+Epoch 78:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+
+Epoch 79:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+
+Epoch 80:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+
+Epoch 81:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+	Batch-level averages (66):	Avg MSE: 0.019159	Avg Weighted MSE: 0.050324
+	Validation loss averages:	Avg MSE: 0.0124135	Avg Weighted MSE: 0.0336006
+Epoch 81: 	train_loss=0.0191848, 	val_loss=0.0124399, 	best_val_loss=0.0115923
+	Patience counter: 1/20
+
+Epoch 82:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+
+Epoch 83:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+
+Epoch 84:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+
+Epoch 85:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+
+Epoch 86:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+	Batch-level averages (66):	Avg MSE: 0.017447	Avg Weighted MSE: 0.045912
+
+Epoch 87:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+
+Epoch 88:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+
+Epoch 89:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+
+Epoch 90:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+
+Epoch 91:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+	Batch-level averages (66):	Avg MSE: 0.015048	Avg Weighted MSE: 0.039690
+
+Epoch 92:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+
+Epoch 93:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+
+Epoch 94:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+
+Epoch 95:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+
+Epoch 96:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+	Batch-level averages (66):	Avg MSE: 0.013840	Avg Weighted MSE: 0.036504
+
+Epoch 97:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+
+Epoch 98:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+
+Epoch 99:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                
+
+Epoch 100:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 101:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.012923	Avg Weighted MSE: 0.034123
+	Validation loss averages:	Avg MSE: 0.0150722	Avg Weighted MSE: 0.0379365
+Epoch 101: 	train_loss=0.0129437, 	val_loss=0.0150947, 	best_val_loss=0.0115923
+	Patience counter: 2/20
+
+Epoch 102:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 103:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 104:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 105:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 106:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.012522	Avg Weighted MSE: 0.033071
+
+Epoch 107:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 108:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 109:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 110:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 111:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.012036	Avg Weighted MSE: 0.031801
+
+Epoch 112:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 113:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 114:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 115:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 116:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.010871	Avg Weighted MSE: 0.028837
+
+Epoch 117:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 118:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 119:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 120:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 121:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.009971	Avg Weighted MSE: 0.026459
+	Validation loss averages:	Avg MSE: 0.0146407	Avg Weighted MSE: 0.0378040
+Epoch 121: 	train_loss=0.0099907, 	val_loss=0.0146628, 	best_val_loss=0.0115923
+	Patience counter: 3/20
+
+Epoch 122:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 123:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 124:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 125:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 126:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.009816	Avg Weighted MSE: 0.026054
+
+Epoch 127:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 128:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 129:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 130:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 131:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.009245	Avg Weighted MSE: 0.024576
+
+Epoch 132:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 133:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 134:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 135:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 136:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.008668	Avg Weighted MSE: 0.023106
+
+Epoch 137:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 138:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 139:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 140:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 141:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.008191	Avg Weighted MSE: 0.021851
+	Validation loss averages:	Avg MSE: 0.0215376	Avg Weighted MSE: 0.0571289
+Epoch 141: 	train_loss=0.0082099, 	val_loss=0.0215592, 	best_val_loss=0.0115923
+	Patience counter: 4/20
+
+Epoch 142:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 143:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 144:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 145:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 146:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.008171	Avg Weighted MSE: 0.021750
+
+Epoch 147:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 148:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 149:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 150:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 151:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.007543	Avg Weighted MSE: 0.020123
+
+Epoch 152:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 153:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 154:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 155:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 156:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.007154	Avg Weighted MSE: 0.019130
+
+Epoch 157:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 158:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 159:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 160:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 161:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.007109	Avg Weighted MSE: 0.019004
+	Validation loss averages:	Avg MSE: 0.0072379	Avg Weighted MSE: 0.0189592
+Epoch 161: 	train_loss=0.0071268, 	val_loss=0.0072573, 	best_val_loss=0.0115923
+	diff Val_loss = 4.33e-03
+
+Epoch 162:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 163:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 164:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 165:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 166:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.006829	Avg Weighted MSE: 0.018268
+
+Epoch 167:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 168:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 169:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 170:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 171:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.006403	Avg Weighted MSE: 0.017147
+
+Epoch 172:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 173:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 174:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 175:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 176:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.006335	Avg Weighted MSE: 0.016995
+
+Epoch 177:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 178:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 179:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 180:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 181:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.006167	Avg Weighted MSE: 0.016541
+	Validation loss averages:	Avg MSE: 0.0054844	Avg Weighted MSE: 0.0145140
+Epoch 181: 	train_loss=0.0061843, 	val_loss=0.0055022, 	best_val_loss=0.0072573
+	diff Val_loss = 1.76e-03
+
+Epoch 182:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 183:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 184:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 185:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 186:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.005892	Avg Weighted MSE: 0.015825
+
+Epoch 187:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 188:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 189:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 190:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 191:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.005770	Avg Weighted MSE: 0.015470
+
+Epoch 192:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 193:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 194:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 195:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 196:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.005391	Avg Weighted MSE: 0.014472
+
+Epoch 197:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 198:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 199:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 200:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 201:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.005379	Avg Weighted MSE: 0.014451
+	Validation loss averages:	Avg MSE: 0.0079841	Avg Weighted MSE: 0.0206931
+Epoch 201: 	train_loss=0.0053964, 	val_loss=0.0080020, 	best_val_loss=0.0055022
+	Patience counter: 1/20
+
+Epoch 202:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 203:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 204:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 205:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 206:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.005206	Avg Weighted MSE: 0.014005
+
+Epoch 207:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 208:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 209:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 210:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 211:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.005066	Avg Weighted MSE: 0.013623
+
+Epoch 212:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 213:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 214:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 215:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 216:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.004858	Avg Weighted MSE: 0.013081
+
+Epoch 217:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 218:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 219:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 220:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 221:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.004784	Avg Weighted MSE: 0.012896
+	Validation loss averages:	Avg MSE: 0.0045892	Avg Weighted MSE: 0.0122355
+Epoch 221: 	train_loss=0.0048002, 	val_loss=0.0046063, 	best_val_loss=0.0055022
+	diff Val_loss = 8.96e-04
+
+Epoch 222:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 223:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 224:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 225:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 226:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.004724	Avg Weighted MSE: 0.012740
+
+Epoch 227:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 228:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 229:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 230:   0%|          | 0/67 [00:00<?, ?it/s]
+Epoch 230:   0%|          | 0/67 [00:13<?, ?it/s]
+                                                 
+
+Epoch 231:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.004650	Avg Weighted MSE: 0.012553
+
+Epoch 232:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 233:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 234:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 235:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 236:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.004508	Avg Weighted MSE: 0.012177
+
+Epoch 237:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 238:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 239:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 240:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 241:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.004427	Avg Weighted MSE: 0.011974
+	Validation loss averages:	Avg MSE: 0.0047476	Avg Weighted MSE: 0.0126600
+Epoch 241: 	train_loss=0.0044430, 	val_loss=0.0047637, 	best_val_loss=0.0046063
+	Patience counter: 1/20
+
+Epoch 242:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 243:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 244:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 245:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 246:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.004391	Avg Weighted MSE: 0.011877
+
+Epoch 247:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 248:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 249:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 250:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 251:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.004396	Avg Weighted MSE: 0.011889
+
+Epoch 252:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 253:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 254:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 255:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 256:   0%|          | 0/67 [00:00<?, ?it/s]
+Epoch 256:   0%|          | 0/67 [00:13<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.004296	Avg Weighted MSE: 0.011627
+
+Epoch 257:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 258:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 259:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 260:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 261:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.004300	Avg Weighted MSE: 0.011637
+	Validation loss averages:	Avg MSE: 0.0051079	Avg Weighted MSE: 0.0135296
+Epoch 261: 	train_loss=0.0043153, 	val_loss=0.0051241, 	best_val_loss=0.0046063
+	Patience counter: 2/20
+
+Epoch 262:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 263:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 264:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 265:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 266:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.004159	Avg Weighted MSE: 0.011270
+
+Epoch 267:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 268:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 269:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 270:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 271:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.004149	Avg Weighted MSE: 0.011236
+
+Epoch 272:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 273:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 274:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 275:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 276:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.004139	Avg Weighted MSE: 0.011215
+
+Epoch 277:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 278:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 279:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 280:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 281:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.004118	Avg Weighted MSE: 0.011169
+	Validation loss averages:	Avg MSE: 0.0041780	Avg Weighted MSE: 0.0111002
+Epoch 281: 	train_loss=0.0041335, 	val_loss=0.0041934, 	best_val_loss=0.0046063
+	diff Val_loss = 4.13e-04
+
+Epoch 282:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 283:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 284:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 285:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 286:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.004097	Avg Weighted MSE: 0.011106
+
+Epoch 287:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 288:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 289:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 290:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 291:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.004081	Avg Weighted MSE: 0.011084
+
+Epoch 292:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 293:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 294:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 295:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 296:   0%|          | 0/67 [00:00<?, ?it/s]
+Epoch 296:   0%|          | 0/67 [00:17<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.004033	Avg Weighted MSE: 0.010955
+
+Epoch 297:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 298:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 299:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 300:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 301:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.004021	Avg Weighted MSE: 0.010922
+	Validation loss averages:	Avg MSE: 0.0041251	Avg Weighted MSE: 0.0109366
+Epoch 301: 	train_loss=0.0040362, 	val_loss=0.0041403, 	best_val_loss=0.0041934
+	diff Val_loss = 5.31e-05
+
+Epoch 302:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 303:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 304:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 305:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 306:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003942	Avg Weighted MSE: 0.010694
+
+Epoch 307:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 308:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 309:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 310:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 311:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003968	Avg Weighted MSE: 0.010778
+
+Epoch 312:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 313:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 314:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 315:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 316:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003917	Avg Weighted MSE: 0.010641
+
+Epoch 317:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 318:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 319:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 320:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 321:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003881	Avg Weighted MSE: 0.010536
+	Validation loss averages:	Avg MSE: 0.0040600	Avg Weighted MSE: 0.0108255
+Epoch 321: 	train_loss=0.0038955, 	val_loss=0.0040751, 	best_val_loss=0.0041403
+	diff Val_loss = 6.51e-05
+
+Epoch 322:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 323:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 324:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 325:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 326:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003915	Avg Weighted MSE: 0.010633
+
+Epoch 327:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 328:   0%|          | 0/67 [00:00<?, ?it/s]
+Epoch 328:   0%|          | 0/67 [00:19<?, ?it/s]
+                                                 
+
+Epoch 329:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 330:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 331:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003901	Avg Weighted MSE: 0.010533
+
+Epoch 332:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 333:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 334:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 335:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 336:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003919	Avg Weighted MSE: 0.010655
+
+Epoch 337:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 338:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 339:   0%|          | 0/67 [00:00<?, ?it/s]
+Epoch 339:   0%|          | 0/67 [00:11<?, ?it/s]
+                                                 
+
+Epoch 340:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 341:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003856	Avg Weighted MSE: 0.010484
+	Validation loss averages:	Avg MSE: 0.0042496	Avg Weighted MSE: 0.0112565
+Epoch 341: 	train_loss=0.0038711, 	val_loss=0.0042646, 	best_val_loss=0.0040751
+	Patience counter: 1/20
+
+Epoch 342:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 343:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 344:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 345:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 346:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003903	Avg Weighted MSE: 0.010617
+
+Epoch 347:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 348:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 349:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 350:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 351:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003871	Avg Weighted MSE: 0.010529
+
+Epoch 352:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 353:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 354:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 355:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 356:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003804	Avg Weighted MSE: 0.010349
+
+Epoch 357:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 358:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 359:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 360:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 361:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003790	Avg Weighted MSE: 0.010315
+	Validation loss averages:	Avg MSE: 0.0039823	Avg Weighted MSE: 0.0105918
+Epoch 361: 	train_loss=0.0038048, 	val_loss=0.0039971, 	best_val_loss=0.0040751
+	diff Val_loss = 7.80e-05
+
+Epoch 362:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 363:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 364:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 365:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 366:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003788	Avg Weighted MSE: 0.010303
+
+Epoch 367:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 368:   0%|          | 0/67 [00:00<?, ?it/s]
+Epoch 368:   0%|          | 0/67 [00:15<?, ?it/s]
+                                                 
+
+Epoch 369:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 370:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 371:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003796	Avg Weighted MSE: 0.010333
+
+Epoch 372:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 373:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 374:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 375:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 376:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003762	Avg Weighted MSE: 0.010237
+
+Epoch 377:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 378:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 379:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 380:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 381:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003779	Avg Weighted MSE: 0.010290
+	Validation loss averages:	Avg MSE: 0.0039419	Avg Weighted MSE: 0.0105722
+Epoch 381: 	train_loss=0.0037937, 	val_loss=0.0039566, 	best_val_loss=0.0039971
+	diff Val_loss = 4.06e-05
+
+Epoch 382:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 383:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 384:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 385:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 386:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003734	Avg Weighted MSE: 0.010170
+
+Epoch 387:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 388:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 389:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 390:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 391:   0%|          | 0/67 [00:00<?, ?it/s]
+Epoch 391:   0%|          | 0/67 [00:14<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003790	Avg Weighted MSE: 0.010318
+
+Epoch 392:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 393:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 394:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 395:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 396:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003738	Avg Weighted MSE: 0.010177
+
+Epoch 397:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 398:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 399:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 400:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 401:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003716	Avg Weighted MSE: 0.010117
+	Validation loss averages:	Avg MSE: 0.0038909	Avg Weighted MSE: 0.0103809
+Epoch 401: 	train_loss=0.0037303, 	val_loss=0.0039055, 	best_val_loss=0.0039566
+	diff Val_loss = 5.10e-05
+
+Epoch 402:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 403:   0%|          | 0/67 [00:00<?, ?it/s]
+Epoch 403:   0%|          | 0/67 [00:10<?, ?it/s]
+                                                 
+
+Epoch 404:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 405:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 406:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003730	Avg Weighted MSE: 0.010155
+
+Epoch 407:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 408:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 409:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 410:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 411:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003701	Avg Weighted MSE: 0.010076
+
+Epoch 412:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 413:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 414:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 415:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 416:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003753	Avg Weighted MSE: 0.010216
+
+Epoch 417:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 418:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 419:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 420:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 421:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003710	Avg Weighted MSE: 0.010104
+	Validation loss averages:	Avg MSE: 0.0038403	Avg Weighted MSE: 0.0103124
+Epoch 421: 	train_loss=0.0037248, 	val_loss=0.0038550, 	best_val_loss=0.0039055
+	diff Val_loss = 5.05e-05
+
+Epoch 422:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 423:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 424:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 425:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 426:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003689	Avg Weighted MSE: 0.010050
+
+Epoch 427:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 428:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 429:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 430:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 431:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003694	Avg Weighted MSE: 0.010060
+
+Epoch 432:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 433:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 434:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 435:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 436:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003768	Avg Weighted MSE: 0.010267
+
+Epoch 437:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 438:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 439:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 440:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 441:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003725	Avg Weighted MSE: 0.010144
+	Validation loss averages:	Avg MSE: 0.0037691	Avg Weighted MSE: 0.0100721
+Epoch 441: 	train_loss=0.0037400, 	val_loss=0.0037836, 	best_val_loss=0.0038550
+	diff Val_loss = 7.14e-05
+
+Epoch 442:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 443:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 444:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 445:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 446:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003674	Avg Weighted MSE: 0.010007
+
+Epoch 447:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 448:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 449:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 450:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 451:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003659	Avg Weighted MSE: 0.009966
+
+Epoch 452:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 453:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 454:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 455:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 456:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003677	Avg Weighted MSE: 0.010010
+
+Epoch 457:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 458:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 459:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 460:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 461:   0%|          | 0/67 [00:00<?, ?it/s]
+Epoch 461:   0%|          | 0/67 [00:10<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003687	Avg Weighted MSE: 0.010044
+	Validation loss averages:	Avg MSE: 0.0037399	Avg Weighted MSE: 0.0100132
+Epoch 461: 	train_loss=0.0037012, 	val_loss=0.0037545, 	best_val_loss=0.0037836
+	diff Val_loss = 2.91e-05
+
+Epoch 462:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 463:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 464:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 465:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 466:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003654	Avg Weighted MSE: 0.009952
+
+Epoch 467:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 468:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 469:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 470:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 471:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003670	Avg Weighted MSE: 0.009997
+
+Epoch 472:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 473:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 474:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 475:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 476:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003670	Avg Weighted MSE: 0.009994
+
+Epoch 477:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 478:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 479:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 480:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 481:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003677	Avg Weighted MSE: 0.010004
+	Validation loss averages:	Avg MSE: 0.0037765	Avg Weighted MSE: 0.0101298
+Epoch 481: 	train_loss=0.0036911, 	val_loss=0.0037910, 	best_val_loss=0.0037545
+	Patience counter: 1/20
+
+Epoch 482:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 483:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 484:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 485:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 486:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003652	Avg Weighted MSE: 0.009948
+
+Epoch 487:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 488:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 489:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 490:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 491:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003658	Avg Weighted MSE: 0.009966
+
+Epoch 492:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 493:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 494:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 495:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 496:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003647	Avg Weighted MSE: 0.009931
+
+Epoch 497:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 498:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 499:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 500:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 501:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003642	Avg Weighted MSE: 0.009919
+	Validation loss averages:	Avg MSE: 0.0037331	Avg Weighted MSE: 0.0099910
+Epoch 501: 	train_loss=0.0036559, 	val_loss=0.0037476, 	best_val_loss=0.0037545
+	diff Val_loss = 6.86e-06
+
+Epoch 502:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 503:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 504:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 505:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 506:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003679	Avg Weighted MSE: 0.010028
+
+Epoch 507:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 508:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 509:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 510:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 511:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003623	Avg Weighted MSE: 0.009869
+
+Epoch 512:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 513:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 514:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 515:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 516:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003630	Avg Weighted MSE: 0.009890
+
+Epoch 517:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 518:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 519:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 520:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 521:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003656	Avg Weighted MSE: 0.009960
+	Validation loss averages:	Avg MSE: 0.0037270	Avg Weighted MSE: 0.0099797
+Epoch 521: 	train_loss=0.0036707, 	val_loss=0.0037414, 	best_val_loss=0.0037476
+	diff Val_loss = 6.17e-06
+
+Epoch 522:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 523:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 524:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 525:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 526:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003668	Avg Weighted MSE: 0.009997
+
+Epoch 527:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 528:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 529:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 530:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 531:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003701	Avg Weighted MSE: 0.010086
+
+Epoch 532:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 533:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 534:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 535:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 536:   0%|          | 0/67 [00:00<?, ?it/s]
+Epoch 536:   0%|          | 0/67 [00:16<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003670	Avg Weighted MSE: 0.010000
+
+Epoch 537:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 538:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 539:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 540:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 541:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003629	Avg Weighted MSE: 0.009885
+	Validation loss averages:	Avg MSE: 0.0037278	Avg Weighted MSE: 0.0099750
+Epoch 541: 	train_loss=0.0036434, 	val_loss=0.0037422, 	best_val_loss=0.0037414
+	Patience counter: 1/20
+
+Epoch 542:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 543:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 544:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 545:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 546:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003646	Avg Weighted MSE: 0.009936
+
+Epoch 547:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 548:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 549:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 550:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 551:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003670	Avg Weighted MSE: 0.010001
+
+Epoch 552:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 553:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 554:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 555:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 556:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003641	Avg Weighted MSE: 0.009915
+
+Epoch 557:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 558:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 559:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 560:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 561:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003648	Avg Weighted MSE: 0.009942
+	Validation loss averages:	Avg MSE: 0.0037500	Avg Weighted MSE: 0.0100510
+Epoch 561: 	train_loss=0.0036628, 	val_loss=0.0037644, 	best_val_loss=0.0037414
+	Patience counter: 2/20
+
+Epoch 562:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 563:   0%|          | 0/67 [00:00<?, ?it/s]
+Epoch 563:   0%|          | 0/67 [00:10<?, ?it/s]
+                                                 
+
+Epoch 564:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 565:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 566:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003626	Avg Weighted MSE: 0.009880
+
+Epoch 567:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 568:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 569:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 570:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 571:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003637	Avg Weighted MSE: 0.009899
+
+Epoch 572:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 573:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 574:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 575:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 576:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003642	Avg Weighted MSE: 0.009925
+
+Epoch 577:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 578:   0%|          | 0/67 [00:00<?, ?it/s]
+Epoch 578:   0%|          | 0/67 [00:14<?, ?it/s]
+                                                 
+
+Epoch 579:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 580:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 581:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003649	Avg Weighted MSE: 0.009942
+	Validation loss averages:	Avg MSE: 0.0037171	Avg Weighted MSE: 0.0099456
+Epoch 581: 	train_loss=0.0036638, 	val_loss=0.0037315, 	best_val_loss=0.0037414
+	diff Val_loss = 9.88e-06
+
+Epoch 582:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 583:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 584:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 585:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 586:   0%|          | 0/67 [00:00<?, ?it/s]
+Epoch 586:   0%|          | 0/67 [00:17<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003628	Avg Weighted MSE: 0.009886
+
+Epoch 587:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 588:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 589:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 590:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 591:   0%|          | 0/67 [00:00<?, ?it/s]
+Epoch 591:   0%|          | 0/67 [00:16<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003632	Avg Weighted MSE: 0.009897
+
+Epoch 592:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 593:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 594:   0%|          | 0/67 [00:00<?, ?it/s]
+Epoch 594:   0%|          | 0/67 [00:15<?, ?it/s]
+                                                 
+
+Epoch 595:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 596:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003633	Avg Weighted MSE: 0.009899
+
+Epoch 597:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 598:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 599:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 600:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 601:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003631	Avg Weighted MSE: 0.009894
+	Validation loss averages:	Avg MSE: 0.0037194	Avg Weighted MSE: 0.0099574
+Epoch 601: 	train_loss=0.0036456, 	val_loss=0.0037339, 	best_val_loss=0.0037315
+	Patience counter: 1/20
+
+Epoch 602:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 603:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 604:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 605:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 606:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003635	Avg Weighted MSE: 0.009906
+
+Epoch 607:   0%|          | 0/67 [00:00<?, ?it/s]
+Epoch 607:   0%|          | 0/67 [00:16<?, ?it/s]
+                                                 
+
+Epoch 608:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 609:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 610:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 611:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003630	Avg Weighted MSE: 0.009892
+
+Epoch 612:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 613:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 614:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 615:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 616:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003631	Avg Weighted MSE: 0.009896
+
+Epoch 617:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 618:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 619:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 620:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 621:   0%|          | 0/67 [00:00<?, ?it/s]
+Epoch 621:   0%|          | 0/67 [00:14<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003652	Avg Weighted MSE: 0.009952
+	Validation loss averages:	Avg MSE: 0.0037191	Avg Weighted MSE: 0.0099554
+Epoch 621: 	train_loss=0.0036664, 	val_loss=0.0037335, 	best_val_loss=0.0037315
+	Patience counter: 2/20
+
+Epoch 622:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 623:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 624:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 625:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 626:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003679	Avg Weighted MSE: 0.010022
+
+Epoch 627:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 628:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 629:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 630:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 631:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003622	Avg Weighted MSE: 0.009873
+
+Epoch 632:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 633:   0%|          | 0/67 [00:00<?, ?it/s]
+Epoch 633:   0%|          | 0/67 [00:15<?, ?it/s]
+                                                 
+
+Epoch 634:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 635:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 636:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003641	Avg Weighted MSE: 0.009916
+
+Epoch 637:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 638:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 639:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 640:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 641:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003620	Avg Weighted MSE: 0.009858
+	Validation loss averages:	Avg MSE: 0.0037216	Avg Weighted MSE: 0.0099662
+Epoch 641: 	train_loss=0.0036347, 	val_loss=0.0037360, 	best_val_loss=0.0037315
+	Patience counter: 3/20
+
+Epoch 642:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 643:   0%|          | 0/67 [00:00<?, ?it/s]
+Epoch 643:   0%|          | 0/67 [00:19<?, ?it/s]
+                                                 
+
+Epoch 644:   0%|          | 0/67 [00:00<?, ?it/s]
+Epoch 644:   0%|          | 0/67 [00:19<?, ?it/s]
+                                                 
+
+Epoch 645:   0%|          | 0/67 [00:00<?, ?it/s]
+Epoch 645:   0%|          | 0/67 [00:18<?, ?it/s]
+                                                 
+
+Epoch 646:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003644	Avg Weighted MSE: 0.009933
+
+Epoch 647:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 648:   0%|          | 0/67 [00:00<?, ?it/s]
+Epoch 648:   0%|          | 0/67 [00:19<?, ?it/s]
+                                                 
+
+Epoch 649:   0%|          | 0/67 [00:00<?, ?it/s]
+Epoch 649:   0%|          | 0/67 [00:18<?, ?it/s]
+                                                 
+
+Epoch 650:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 651:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003645	Avg Weighted MSE: 0.009935
+
+Epoch 652:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 653:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 654:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 655:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 656:   0%|          | 0/67 [00:00<?, ?it/s]
+Epoch 656:   0%|          | 0/67 [00:17<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003665	Avg Weighted MSE: 0.009989
+
+Epoch 657:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 658:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 659:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 660:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 661:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003625	Avg Weighted MSE: 0.009879
+	Validation loss averages:	Avg MSE: 0.0037162	Avg Weighted MSE: 0.0099470
+Epoch 661: 	train_loss=0.0036395, 	val_loss=0.0037306, 	best_val_loss=0.0037315
+	diff Val_loss = 9.73e-07
+
+Epoch 662:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 663:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 664:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 665:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 666:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003635	Avg Weighted MSE: 0.009898
+
+Epoch 667:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 668:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 669:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 670:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 671:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003627	Avg Weighted MSE: 0.009881
+
+Epoch 672:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 673:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 674:   0%|          | 0/67 [00:00<?, ?it/s]
+Epoch 674:   0%|          | 0/67 [00:14<?, ?it/s]
+                                                 
+
+Epoch 675:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 676:   0%|          | 0/67 [00:00<?, ?it/s]
+Epoch 676:   0%|          | 0/67 [00:13<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003605	Avg Weighted MSE: 0.009825
+
+Epoch 677:   0%|          | 0/67 [00:00<?, ?it/s]
+Epoch 677:   0%|          | 0/67 [00:12<?, ?it/s]
+                                                 
+
+Epoch 678:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 679:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 680:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 681:   0%|          | 0/67 [00:00<?, ?it/s]
+Epoch 681:   0%|          | 0/67 [00:16<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003607	Avg Weighted MSE: 0.009830
+	Validation loss averages:	Avg MSE: 0.0037164	Avg Weighted MSE: 0.0099489
+Epoch 681: 	train_loss=0.0036213, 	val_loss=0.0037308, 	best_val_loss=0.0037306
+	Patience counter: 1/20
+
+Epoch 682:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 683:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 684:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 685:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 686:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003642	Avg Weighted MSE: 0.009927
+
+Epoch 687:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 688:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 689:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 690:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 691:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003631	Avg Weighted MSE: 0.009894
+
+Epoch 692:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 693:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 694:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 695:   0%|          | 0/67 [00:00<?, ?it/s]
+Epoch 695:   0%|          | 0/67 [00:12<?, ?it/s]
+                                                 
+
+Epoch 696:   0%|          | 0/67 [00:00<?, ?it/s]
+Epoch 696:   0%|          | 0/67 [00:11<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003648	Avg Weighted MSE: 0.009945
+
+Epoch 697:   0%|          | 0/67 [00:00<?, ?it/s]
+Epoch 697:   0%|          | 0/67 [00:11<?, ?it/s]
+                                                 
+
+Epoch 698:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 699:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 700:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 701:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003631	Avg Weighted MSE: 0.009889
+	Validation loss averages:	Avg MSE: 0.0037160	Avg Weighted MSE: 0.0099481
+Epoch 701: 	train_loss=0.0036451, 	val_loss=0.0037304, 	best_val_loss=0.0037306
+	diff Val_loss = 1.29e-07
+
+Epoch 702:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 703:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 704:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 705:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 706:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003622	Avg Weighted MSE: 0.009867
+
+Epoch 707:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 708:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 709:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 710:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 711:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003634	Avg Weighted MSE: 0.009898
+
+Epoch 712:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 713:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 714:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 715:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 716:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003616	Avg Weighted MSE: 0.009855
+
+Epoch 717:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 718:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 719:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 720:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 721:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003627	Avg Weighted MSE: 0.009870
+	Validation loss averages:	Avg MSE: 0.0037181	Avg Weighted MSE: 0.0099541
+Epoch 721: 	train_loss=0.0036414, 	val_loss=0.0037325, 	best_val_loss=0.0037304
+	Patience counter: 1/20
+
+Epoch 722:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 723:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 724:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 725:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 726:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003622	Avg Weighted MSE: 0.009872
+
+Epoch 727:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 728:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 729:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 730:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 731:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003630	Avg Weighted MSE: 0.009896
+
+Epoch 732:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 733:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 734:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 735:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 736:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003617	Avg Weighted MSE: 0.009856
+
+Epoch 737:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 738:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 739:   0%|          | 0/67 [00:00<?, ?it/s]
+Epoch 739:   0%|          | 0/67 [00:14<?, ?it/s]
+                                                 
+
+Epoch 740:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 741:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003625	Avg Weighted MSE: 0.009882
+	Validation loss averages:	Avg MSE: 0.0037162	Avg Weighted MSE: 0.0099465
+Epoch 741: 	train_loss=0.0036396, 	val_loss=0.0037306, 	best_val_loss=0.0037304
+	Patience counter: 2/20
+
+Epoch 742:   0%|          | 0/67 [00:00<?, ?it/s]
+Epoch 742:   0%|          | 0/67 [00:14<?, ?it/s]
+                                                 
+
+Epoch 743:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 744:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 745:   0%|          | 0/67 [00:00<?, ?it/s]
+Epoch 745:   0%|          | 0/67 [00:13<?, ?it/s]
+                                                 
+
+Epoch 746:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003642	Avg Weighted MSE: 0.009924
+
+Epoch 747:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 748:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 749:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 750:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 751:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003628	Avg Weighted MSE: 0.009888
+
+Epoch 752:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 753:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 754:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 755:   0%|          | 0/67 [00:00<?, ?it/s]
+Epoch 755:   0%|          | 0/67 [00:15<?, ?it/s]
+                                                 
+
+Epoch 756:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003606	Avg Weighted MSE: 0.009824
+
+Epoch 757:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 758:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 759:   0%|          | 0/67 [00:00<?, ?it/s]
+Epoch 759:   0%|          | 0/67 [00:12<?, ?it/s]
+                                                 
+
+Epoch 760:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 761:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003643	Avg Weighted MSE: 0.009925
+	Validation loss averages:	Avg MSE: 0.0037169	Avg Weighted MSE: 0.0099482
+Epoch 761: 	train_loss=0.0036569, 	val_loss=0.0037313, 	best_val_loss=0.0037304
+	Patience counter: 3/20
+
+Epoch 762:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 763:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 764:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 765:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 766:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003612	Avg Weighted MSE: 0.009842
+
+Epoch 767:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 768:   0%|          | 0/67 [00:00<?, ?it/s]
+Epoch 768:   0%|          | 0/67 [00:10<?, ?it/s]
+                                                 
+
+Epoch 769:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 770:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 771:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003612	Avg Weighted MSE: 0.009843
+
+Epoch 772:   0%|          | 0/67 [00:00<?, ?it/s]
+Epoch 772:   0%|          | 0/67 [00:11<?, ?it/s]
+                                                 
+
+Epoch 773:   0%|          | 0/67 [00:00<?, ?it/s]
+Epoch 773:   0%|          | 0/67 [00:10<?, ?it/s]
+                                                 
+
+Epoch 774:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 775:   0%|          | 0/67 [00:00<?, ?it/s]
+Epoch 775:   0%|          | 0/67 [00:19<?, ?it/s]
+                                                 
+
+Epoch 776:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003619	Avg Weighted MSE: 0.009858
+
+Epoch 777:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 778:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 779:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 780:   0%|          | 0/67 [00:00<?, ?it/s]
+Epoch 780:   0%|          | 0/67 [00:11<?, ?it/s]
+                                                 
+
+Epoch 781:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003641	Avg Weighted MSE: 0.009923
+	Validation loss averages:	Avg MSE: 0.0037161	Avg Weighted MSE: 0.0099462
+Epoch 781: 	train_loss=0.0036553, 	val_loss=0.0037305, 	best_val_loss=0.0037304
+	Patience counter: 4/20
+
+Epoch 782:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 783:   0%|          | 0/67 [00:00<?, ?it/s]
+Epoch 783:   0%|          | 0/67 [00:10<?, ?it/s]
+                                                 
+
+Epoch 784:   0%|          | 0/67 [00:00<?, ?it/s]
+Epoch 784:   0%|          | 0/67 [00:19<?, ?it/s]
+                                                 
+
+Epoch 785:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 786:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003607	Avg Weighted MSE: 0.009830
+
+Epoch 787:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 788:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 789:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 790:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 791:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003629	Avg Weighted MSE: 0.009889
+
+Epoch 792:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 793:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 794:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 795:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 796:   0%|          | 0/67 [00:00<?, ?it/s]
+Epoch 796:   0%|          | 0/67 [00:17<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003636	Avg Weighted MSE: 0.009908
+
+Epoch 797:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 798:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 799:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 800:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 801:   0%|          | 0/67 [00:00<?, ?it/s]
+Epoch 801:   0%|          | 0/67 [00:17<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003613	Avg Weighted MSE: 0.009843
+	Validation loss averages:	Avg MSE: 0.0037164	Avg Weighted MSE: 0.0099468
+Epoch 801: 	train_loss=0.0036270, 	val_loss=0.0037308, 	best_val_loss=0.0037304
+	Patience counter: 5/20
+
+Epoch 802:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 803:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 804:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 805:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 806:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003683	Avg Weighted MSE: 0.010042
+
+Epoch 807:   0%|          | 0/67 [00:00<?, ?it/s]
+Epoch 807:   0%|          | 0/67 [00:15<?, ?it/s]
+                                                 
+
+Epoch 808:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 809:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 810:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 811:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003697	Avg Weighted MSE: 0.010077
+
+Epoch 812:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 813:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 814:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 815:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 816:   0%|          | 0/67 [00:00<?, ?it/s]
+Epoch 816:   0%|          | 0/67 [00:13<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003605	Avg Weighted MSE: 0.009824
+
+Epoch 817:   0%|          | 0/67 [00:00<?, ?it/s]
+Epoch 817:   0%|          | 0/67 [00:19<?, ?it/s]
+                                                 
+
+Epoch 818:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 819:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 820:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 821:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003712	Avg Weighted MSE: 0.010119
+	Validation loss averages:	Avg MSE: 0.0037158	Avg Weighted MSE: 0.0099447
+Epoch 821: 	train_loss=0.0037271, 	val_loss=0.0037302, 	best_val_loss=0.0037304
+	diff Val_loss = 2.41e-07
+
+Epoch 822:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 823:   0%|          | 0/67 [00:00<?, ?it/s]
+Epoch 823:   0%|          | 0/67 [00:11<?, ?it/s]
+                                                 
+
+Epoch 824:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 825:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 826:   0%|          | 0/67 [00:00<?, ?it/s]
+Epoch 826:   0%|          | 0/67 [00:18<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003611	Avg Weighted MSE: 0.009840
+
+Epoch 827:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 828:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 829:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 830:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 831:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003654	Avg Weighted MSE: 0.009932
+
+Epoch 832:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 833:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 834:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 835:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 836:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003633	Avg Weighted MSE: 0.009898
+
+Epoch 837:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 838:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 839:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 840:   0%|          | 0/67 [00:00<?, ?it/s]
+Epoch 840:   0%|          | 0/67 [00:11<?, ?it/s]
+                                                 
+
+Epoch 841:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003619	Avg Weighted MSE: 0.009860
+	Validation loss averages:	Avg MSE: 0.0037163	Avg Weighted MSE: 0.0099463
+Epoch 841: 	train_loss=0.0036332, 	val_loss=0.0037307, 	best_val_loss=0.0037302
+	Patience counter: 1/20
+
+Epoch 842:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 843:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 844:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 845:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 846:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003685	Avg Weighted MSE: 0.010038
+
+Epoch 847:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 848:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 849:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 850:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 851:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003597	Avg Weighted MSE: 0.009801
+
+Epoch 852:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 853:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 854:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 855:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 856:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003654	Avg Weighted MSE: 0.009957
+
+Epoch 857:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 858:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 859:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 860:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 861:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003629	Avg Weighted MSE: 0.009892
+	Validation loss averages:	Avg MSE: 0.0037158	Avg Weighted MSE: 0.0099445
+Epoch 861: 	train_loss=0.0036434, 	val_loss=0.0037302, 	best_val_loss=0.0037302
+	Patience counter: 2/20
+
+Epoch 862:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 863:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 864:   0%|          | 0/67 [00:00<?, ?it/s]
+Epoch 864:   0%|          | 0/67 [00:15<?, ?it/s]
+                                                 
+
+Epoch 865:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 866:   0%|          | 0/67 [00:00<?, ?it/s]
+Epoch 866:   0%|          | 0/67 [00:14<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003688	Avg Weighted MSE: 0.010051
+
+Epoch 867:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 868:   0%|          | 0/67 [00:00<?, ?it/s]
+Epoch 868:   0%|          | 0/67 [00:14<?, ?it/s]
+                                                 
+
+Epoch 869:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 870:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 871:   0%|          | 0/67 [00:00<?, ?it/s]
+Epoch 871:   0%|          | 0/67 [00:12<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003602	Avg Weighted MSE: 0.009815
+
+Epoch 872:   0%|          | 0/67 [00:00<?, ?it/s]
+Epoch 872:   0%|          | 0/67 [00:12<?, ?it/s]
+                                                 
+
+Epoch 873:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 874:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 875:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 876:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003621	Avg Weighted MSE: 0.009867
+
+Epoch 877:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 878:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 879:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 880:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 881:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003680	Avg Weighted MSE: 0.010025
+	Validation loss averages:	Avg MSE: 0.0037162	Avg Weighted MSE: 0.0099462
+Epoch 881: 	train_loss=0.0036941, 	val_loss=0.0037306, 	best_val_loss=0.0037302
+	Patience counter: 3/20
+
+Epoch 882:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 883:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 884:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 885:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 886:   0%|          | 0/67 [00:00<?, ?it/s]
+Epoch 886:   0%|          | 0/67 [00:17<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003633	Avg Weighted MSE: 0.009895
+
+Epoch 887:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 888:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 889:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 890:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 891:   0%|          | 0/67 [00:00<?, ?it/s]
+Epoch 891:   0%|          | 0/67 [00:18<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003611	Avg Weighted MSE: 0.009840
+
+Epoch 892:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 893:   0%|          | 0/67 [00:00<?, ?it/s]
+Epoch 893:   0%|          | 0/67 [00:19<?, ?it/s]
+                                                 
+
+Epoch 894:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 895:   0%|          | 0/67 [00:00<?, ?it/s]
+Epoch 895:   0%|          | 0/67 [00:18<?, ?it/s]
+                                                 
+
+Epoch 896:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003694	Avg Weighted MSE: 0.010068
+
+Epoch 897:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 898:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 899:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 900:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 901:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003636	Avg Weighted MSE: 0.009912
+	Validation loss averages:	Avg MSE: 0.0037161	Avg Weighted MSE: 0.0099455
+Epoch 901: 	train_loss=0.0036509, 	val_loss=0.0037305, 	best_val_loss=0.0037302
+	Patience counter: 4/20
+
+Epoch 902:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 903:   0%|          | 0/67 [00:00<?, ?it/s]
+Epoch 903:   0%|          | 0/67 [00:10<?, ?it/s]
+                                                 
+
+Epoch 904:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 905:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 906:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003632	Avg Weighted MSE: 0.009900
+
+Epoch 907:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 908:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 909:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 910:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 911:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003618	Avg Weighted MSE: 0.009858
+
+Epoch 912:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 913:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 914:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 915:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 916:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003619	Avg Weighted MSE: 0.009863
+
+Epoch 917:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 918:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 919:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 920:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 921:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003608	Avg Weighted MSE: 0.009831
+	Validation loss averages:	Avg MSE: 0.0037164	Avg Weighted MSE: 0.0099463
+Epoch 921: 	train_loss=0.0036220, 	val_loss=0.0037308, 	best_val_loss=0.0037302
+	Patience counter: 5/20
+
+Epoch 922:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 923:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 924:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 925:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 926:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003619	Avg Weighted MSE: 0.009862
+
+Epoch 927:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 928:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 929:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 930:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 931:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003607	Avg Weighted MSE: 0.009831
+
+Epoch 932:   0%|          | 0/67 [00:00<?, ?it/s]
+Epoch 932:   0%|          | 0/67 [00:10<?, ?it/s]
+                                                 
+
+Epoch 933:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 934:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 935:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 936:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003614	Avg Weighted MSE: 0.009844
+
+Epoch 937:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 938:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 939:   0%|          | 0/67 [00:00<?, ?it/s]
+Epoch 939:   0%|          | 0/67 [00:19<?, ?it/s]
+                                                 
+
+Epoch 940:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 941:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003623	Avg Weighted MSE: 0.009872
+	Validation loss averages:	Avg MSE: 0.0037160	Avg Weighted MSE: 0.0099449
+Epoch 941: 	train_loss=0.0036372, 	val_loss=0.0037304, 	best_val_loss=0.0037302
+	Patience counter: 6/20
+
+Epoch 942:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 943:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 944:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 945:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 946:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003624	Avg Weighted MSE: 0.009880
+
+Epoch 947:   0%|          | 0/67 [00:00<?, ?it/s]
+Epoch 947:   0%|          | 0/67 [00:12<?, ?it/s]
+                                                 
+
+Epoch 948:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 949:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 950:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 951:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003633	Avg Weighted MSE: 0.009896
+
+Epoch 952:   0%|          | 0/67 [00:00<?, ?it/s]
+Epoch 952:   0%|          | 0/67 [00:11<?, ?it/s]
+                                                 
+
+Epoch 953:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 954:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 955:   0%|          | 0/67 [00:00<?, ?it/s]
+Epoch 955:   0%|          | 0/67 [00:10<?, ?it/s]
+                                                 
+
+Epoch 956:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003635	Avg Weighted MSE: 0.009907
+
+Epoch 957:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 958:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 959:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 960:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 961:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003636	Avg Weighted MSE: 0.009911
+	Validation loss averages:	Avg MSE: 0.0037161	Avg Weighted MSE: 0.0099456
+Epoch 961: 	train_loss=0.0036506, 	val_loss=0.0037305, 	best_val_loss=0.0037302
+	Patience counter: 7/20
+
+Epoch 962:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 963:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 964:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 965:   0%|          | 0/67 [00:00<?, ?it/s]
+Epoch 965:   0%|          | 0/67 [00:12<?, ?it/s]
+                                                 
+
+Epoch 966:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003616	Avg Weighted MSE: 0.009854
+
+Epoch 967:   0%|          | 0/67 [00:00<?, ?it/s]
+Epoch 967:   0%|          | 0/67 [00:12<?, ?it/s]
+                                                 
+
+Epoch 968:   0%|          | 0/67 [00:00<?, ?it/s]
+Epoch 968:   0%|          | 0/67 [00:11<?, ?it/s]
+                                                 
+
+Epoch 969:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 970:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 971:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003630	Avg Weighted MSE: 0.009894
+
+Epoch 972:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 973:   0%|          | 0/67 [00:00<?, ?it/s]
+Epoch 973:   0%|          | 0/67 [00:14<?, ?it/s]
+                                                 
+
+Epoch 974:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 975:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 976:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003637	Avg Weighted MSE: 0.009914
+
+Epoch 977:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 978:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 979:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 980:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 981:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003635	Avg Weighted MSE: 0.009906
+	Validation loss averages:	Avg MSE: 0.0037162	Avg Weighted MSE: 0.0099458
+Epoch 981: 	train_loss=0.0036490, 	val_loss=0.0037306, 	best_val_loss=0.0037302
+	Patience counter: 8/20
+
+Epoch 982:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 983:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 984:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 985:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 986:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003608	Avg Weighted MSE: 0.009833
+
+Epoch 987:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 988:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 989:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 990:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 991:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003618	Avg Weighted MSE: 0.009861
+
+Epoch 992:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 993:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 994:   0%|          | 0/67 [00:00<?, ?it/s]
+Epoch 994:   0%|          | 0/67 [00:17<?, ?it/s]
+                                                 
+
+Epoch 995:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 996:   0%|          | 0/67 [00:00<?, ?it/s]
+Epoch 996:   0%|          | 0/67 [00:17<?, ?it/s]
+                                                 
+	Batch-level averages (66):	Avg MSE: 0.003624	Avg Weighted MSE: 0.009869
+
+Epoch 997:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 998:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 999:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                 
+
+Epoch 1000:   0%|          | 0/67 [00:00<?, ?it/s]
+                                                  
+	Batch-level averages (66):	Avg MSE: 0.003715	Avg Weighted MSE: 0.010120
+	Validation loss averages:	Avg MSE: 0.0037161	Avg Weighted MSE: 0.0099454
+Epoch 1000: 	train_loss=0.0037300, 	val_loss=0.0037305, 	best_val_loss=0.0037302
+	Patience counter: 9/20
+======== Training finished ========
+end time: Mon Mar 23 15:47:28 2026
+ (1774277248.5679486)
+
+Training finished in 9288.20s, best val_loss=0.0037
+======== Done ========
+Log saved to: /home/dynamicnanophotonic/prj_dimer/2026-03-23_train_dimer_5650ta/step1_wb/Run05_L3_H80_n_batch64_lr_rate0.01_none_none_log_log10/0_log.txt
+Saveing weights ... 
+
+File not found — creating new one. /home/dynamicnanophotonic/prj_dimer/2026-03-23_train_dimer_5650ta/step1_wb/Run05_L3_H80_n_batch64_lr_rate0.01_none_none_log_log10/w_0_n_all.txt
+File not found — creating new one. /home/dynamicnanophotonic/prj_dimer/2026-03-23_train_dimer_5650ta/step1_wb/Run05_L3_H80_n_batch64_lr_rate0.01_none_none_log_log10/b_0_n_all.txt
+File not found — creating new one. /home/dynamicnanophotonic/prj_dimer/2026-03-23_train_dimer_5650ta/step1_wb/Run05_L3_H80_n_batch64_lr_rate0.01_none_none_log_log10/w_1_n_all.txt
+File not found — creating new one. /home/dynamicnanophotonic/prj_dimer/2026-03-23_train_dimer_5650ta/step1_wb/Run05_L3_H80_n_batch64_lr_rate0.01_none_none_log_log10/b_1_n_all.txt
+File not found — creating new one. /home/dynamicnanophotonic/prj_dimer/2026-03-23_train_dimer_5650ta/step1_wb/Run05_L3_H80_n_batch64_lr_rate0.01_none_none_log_log10/w_2_n_all.txt
+File not found — creating new one. /home/dynamicnanophotonic/prj_dimer/2026-03-23_train_dimer_5650ta/step1_wb/Run05_L3_H80_n_batch64_lr_rate0.01_none_none_log_log10/b_2_n_all.txt
+File not found — creating new one. /home/dynamicnanophotonic/prj_dimer/2026-03-23_train_dimer_5650ta/step1_wb/Run05_L3_H80_n_batch64_lr_rate0.01_none_none_log_log10/w_3_n_all.txt
+File not found — creating new one. /home/dynamicnanophotonic/prj_dimer/2026-03-23_train_dimer_5650ta/step1_wb/Run05_L3_H80_n_batch64_lr_rate0.01_none_none_log_log10/b_3_n_all.txt
+Saveing weights ... 
+
+File not found — creating new one. /home/dynamicnanophotonic/prj_dimer/2026-03-23_train_dimer_5650ta/step1_wb/Run05_L3_H80_n_batch64_lr_rate0.01_none_none_log_log10/w_0_n_best.txt
+File not found — creating new one. /home/dynamicnanophotonic/prj_dimer/2026-03-23_train_dimer_5650ta/step1_wb/Run05_L3_H80_n_batch64_lr_rate0.01_none_none_log_log10/b_0_n_best.txt
+File not found — creating new one. /home/dynamicnanophotonic/prj_dimer/2026-03-23_train_dimer_5650ta/step1_wb/Run05_L3_H80_n_batch64_lr_rate0.01_none_none_log_log10/w_1_n_best.txt
+File not found — creating new one. /home/dynamicnanophotonic/prj_dimer/2026-03-23_train_dimer_5650ta/step1_wb/Run05_L3_H80_n_batch64_lr_rate0.01_none_none_log_log10/b_1_n_best.txt
+File not found — creating new one. /home/dynamicnanophotonic/prj_dimer/2026-03-23_train_dimer_5650ta/step1_wb/Run05_L3_H80_n_batch64_lr_rate0.01_none_none_log_log10/w_2_n_best.txt
+File not found — creating new one. /home/dynamicnanophotonic/prj_dimer/2026-03-23_train_dimer_5650ta/step1_wb/Run05_L3_H80_n_batch64_lr_rate0.01_none_none_log_log10/b_2_n_best.txt
+File not found — creating new one. /home/dynamicnanophotonic/prj_dimer/2026-03-23_train_dimer_5650ta/step1_wb/Run05_L3_H80_n_batch64_lr_rate0.01_none_none_log_log10/w_3_n_best.txt
+File not found — creating new one. /home/dynamicnanophotonic/prj_dimer/2026-03-23_train_dimer_5650ta/step1_wb/Run05_L3_H80_n_batch64_lr_rate0.01_none_none_log_log10/b_3_n_best.txt
+
+=== Saving epoch information ===
+Number of epochs: 1000
+=== Saved to: /home/dynamicnanophotonic/prj_dimer/2026-03-23_train_dimer_5650ta/step1_wb/Run05_L3_H80_n_batch64_lr_rate0.01_none_none_log_log10/epoch_info.txt
+
+✅ Epoch information saved successfully.
+training_metrics_across_epochs saved as /home/dynamicnanophotonic/prj_dimer/2026-03-23_train_dimer_5650ta/step1_wb/Run05_L3_H80_n_batch64_lr_rate0.01_none_none_log_log10/0_training_metrics_across_epochs.png
