@@ -1,0 +1,142 @@
+#switchtolayout;
+#Adds a Total Field Scattered Field (TFSF) source to the simulation environment.
+addtfsf;
+set("name","tfsf_source");
+set("injection axis",injection_axis);#x,y=p-polarized, z=s_polarized
+set("direction","forward");
+set("wavelength start",wavelength_start);
+set("wavelength stop",wavelength_stop);
+
+set("x",0); set("y",0); set("z",0);
+set("x min", xmin - TFSF_margin);
+set("x max", xmax + TFSF_margin);
+set("y min", ymin - TFSF_margin);
+set("y max", ymax + TFSF_margin);
+set("z min", zmin - TFSF_margin);
+set("z max", zmax + TFSF_margin);
+
+
+#add a 2D z-normal frequency domain field profile monitor
+adddftmonitor;
+set("name","z_normal_DFT_monitor");
+set("monitor type",7); # 2D z-normal
+
+set("x",0); set("y",0); set("z",0);
+set("x min", xmin - normal_DFT_monitor_margin);
+set("x max", xmax + normal_DFT_monitor_margin);
+set("y min", ymin - normal_DFT_monitor_margin);
+set("y max", ymax + normal_DFT_monitor_margin);
+#set("z min", zmin - normal_DFT_monitor_margin);
+#set("z max", zmax + normal_DFT_monitor_margin);
+
+set("output power",0);  # unselect checkbox 
+set("output Px",1);  # select checkbox 
+set("output Py",1);  # select checkbox 
+set("output Pz",1);  # select checkbox
+set("override global monitor settings", 1);
+set("frequency points", monitor_frequency_points);
+#add a 2D y-normal frequency domain field profile monitor
+adddftmonitor;
+set("name","y_normal_DFT_monitor");
+set("monitor type",6); # 2D y-normal
+
+set("x",0); set("y",0); set("z",0);
+set("x min", xmin - normal_DFT_monitor_margin);
+set("x max", xmax + normal_DFT_monitor_margin);
+#set("y min", ymin - normal_DFT_monitor_margin);
+#set("y max", ymax + normal_DFT_monitor_margin);
+set("z min", zmin - normal_DFT_monitor_margin);
+set("z max", zmax + normal_DFT_monitor_margin);
+
+set("output power",0);  # unselect checkbox 
+set("output Px",1);  # select checkbox 
+set("output Py",1);  # select checkbox 
+set("output Pz",1);  # select checkbox 
+set("override global monitor settings", 1);
+set("frequency points", monitor_frequency_points);
+#add a 2D x-normal frequency domain field profile monitor
+adddftmonitor;
+set("name","x_normal_DFT_monitor");
+set("monitor type",5); # 2D x-normal
+
+set("x",0); set("y",0); set("z",0);
+#set("x min", xmin - normal_DFT_monitor_margin);
+#set("x max", xmax + normal_DFT_monitor_margin);
+set("y min", ymin - normal_DFT_monitor_margin);
+set("y max", ymax + normal_DFT_monitor_margin);
+set("z min", zmin - normal_DFT_monitor_margin);
+set("z max", zmax + normal_DFT_monitor_margin);
+
+set("output power",0);  # unselect checkbox 
+set("output Px",1);  # select checkbox 
+set("output Py",1);  # select checkbox 
+set("output Pz",1);  # select checkbox 
+set("override global monitor settings", 1);
+set("frequency points", monitor_frequency_points);
+
+#Adds a time monitor to the simulation environment.
+addtime;
+set("name","time_corner");
+set("monitor type",1);  # point
+#set("number of snapshots",750);
+set("x min", xmin - time_corner_monitor_margin);
+set("x max", xmax + time_corner_monitor_margin);
+set("y min", ymin - time_corner_monitor_margin);
+set("y max", ymax + time_corner_monitor_margin);
+set("z min", zmin - time_corner_monitor_margin);
+set("z max", zmax + time_corner_monitor_margin);
+
+#add a mesh override region in FDTD
+addmesh;
+set("name","mesh");
+set("x",0); set("y",0); set("z",0);
+set("x min", xmin - mesh_region_margin);
+set("x max", xmax + mesh_region_margin);
+set("y min", ymin - mesh_region_margin);
+set("y max", ymax + mesh_region_margin);
+set("z min", zmin - mesh_region_margin);
+set("z max", zmax + mesh_region_margin);
+
+# enable in X direction and disable in Y,Z directions
+# restrict mesh by defining maximum step size
+set("set maximum mesh step",1);
+set("override x mesh",1);
+set("dx",override_mesh_size);
+set("override y mesh",1);
+set("dy",override_mesh_size);
+set("override z mesh",1);
+set("dz",override_mesh_size);
+
+#add a 3D FDTD solver region
+addfdtd;
+#set("name","FDTDx");
+set("simulation time", simulation_time);
+set("simulation temperature", simulation_temperature_K);
+if (background_material=="vaccum") {
+    mat = "<Object defined dielectric>";
+    bindex=1;}
+    else 
+    {
+        mat=background_material;
+        }
+set("background material", mat);
+set("index", bindex);
+
+set("dimension",2);  #  1 = 2D, 2 = 3D
+
+set("x",0); set("y",0); set("z",0);
+set("x min", xmin - FDTD_simulation_margin);
+set("x max", xmax + FDTD_simulation_margin);
+set("y min", ymin - FDTD_simulation_margin);
+set("y max", ymax + FDTD_simulation_margin);
+set("z min", zmin - FDTD_simulation_margin);
+set("z max", zmax + FDTD_simulation_margin);
+
+set("mesh accuracy", 3);
+set("auto scale pml parameters", 0);
+#set("set based on source angle", 0);
+
+select("time_corner"); set("enabled", 0);   # or false
+select("x_normal_DFT_monitor"); set("enabled", 0);   # or false
+select("y_normal_DFT_monitor"); set("enabled", 0);   # or false
+select("z_normal_DFT_monitor"); set("enabled", 0);   # or false

@@ -1,0 +1,57 @@
+#clear; clc; closeall; deleteall;
+#Job_csv_file="50ta_3_circles.csv";
+#R = readdata(Job_csv_file+".csv");
+#i=1;
+
+mat = "Au (Gold) - Johnson and Christy";
+group_name = "::model::NPs";
+name_prefix='NPs';
+
+function add_NP(group_name, name_prefix, mat, j_th, Cx, Cy, r){
+    addsphere;
+    set("x",Cx);
+    set("y",Cy);
+    set("z",0);
+    set("radius",r);
+    set("material",mat);
+    set("override mesh order from material database",1);
+    set("mesh order", 2);
+    set("name",name_prefix+"_"+num2str(j_th));
+    select(name_prefix+"_"+num2str(j_th));
+    addtogroup(group_name);
+}
+
+id      = R(i,1);
+N = R(i,2);
+xmin = R(i,3)*1e-9;
+xmax = R(i,4)*1e-9;
+ymin = R(i,5)*1e-9;
+ymax = R(i,6)*1e-9;
+
+r = zeros(length(R(:,2)),R(i,2));
+cx = zeros(length(R(:,2)),R(i,2));
+cy = zeros(length(R(:,2)),R(i,2));
+
+for(j=1:R(i,2)){
+    idr = 6+j; # 7, 8 , 9
+    idcx= 6+j+(j-1)+R(i,2); #10 , 12, 14
+    idcy= 6+j+(j-1)+1+R(i,2); #11 , 13, 15
+    r (i,j) = R(i,idr)*1e-9;
+    cx(i,j) = R(i,idcx)*1e-9;
+    cy(i,j) = R(i,idcy)*1e-9;
+    
+    ?" idr"+num2str(j)+" = "+ num2str(idr)+
+    " idcx"+num2str(j)+" = "+ num2str(idcx)+
+    " idcy"+num2str(j)+" = "+ num2str(idcy)+
+    " r"+num2str(j)+" = "+ num2str(r (i,j))+
+    "  cx"+num2str(j)+" = "+ num2str(cx (i,j))+
+    "  cy"+num2str(j)+" = "+ num2str(cy (i,j))+   
+    "";
+    
+    add_NP(group_name, name_prefix, mat, j, cx(i,j), cy(i,j), r(i,j));
+}
+
+zmin = -max(r(i,:)); 
+zmax =  max(r(i,:)); 
+
+

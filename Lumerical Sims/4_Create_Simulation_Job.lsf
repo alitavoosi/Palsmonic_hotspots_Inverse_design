@@ -1,0 +1,167 @@
+clear; clc; closeall;
+do_prepare_design=true;
+do_save_design=true;
+do_run_design=true;
+do_analysis_design=false;
+
+#Job_csv_file
+runversion = [1];
+base_project_name = "kz_";
+Job_csv_file="3000ta_2_circles_with_gaps_exp";
+R = readdata("_CSV/"+Job_csv_file+".csv");
+NumSweeps = 1:length(R(:,1));
+?NumSweeps(1);
+?NumSweeps(end);
+
+#NPs
+#override_mesh = 2e-9; #size in nm.
+
+#wavelength
+wavelength_start=0.48e-6;
+wavelength_stop=0.9e-6;
+injection_axis="z"; #x, y, z
+monitor_frequency_points=80; #reduced from 100 points
+
+#load constants
+sweepfolder=num2str(runversion)+"_"+Job_csv_file+"_"+base_project_name;
+project=pwd+"/"+"_Sample_mie_scattering_fdtd.fsp";
+load(project);
+switchtolayout;
+
+# Preparing Simulation Jobs
+if(do_prepare_design==true) {
+    filename=cell(length(R(:,1)));
+    for(i=NumSweeps(1):NumSweeps(end)) {
+        ?i;
+        # Run the simulation if it is in layout mode
+        switchtolayout;
+        deleteall;
+                
+        #add_structure;
+        add_structures_CSV_list_withgaps;
+		
+        #FDTD
+        base_time = 50e-15;          # 50 fs
+        per_particle_time = 25e-15;  # 25 fs per NP
+        simulation_time = base_time + (N-1) * per_particle_time;         #sim time​=Tinjection​+5–10×Tresonance​
+        simulation_temperature_K=300;
+        background_material="vaccum";
+        
+        #if (override_mesh != "") {
+            override_mesh_size = override_mesh;
+      #  } else {
+       #     min_gap = gap ; mesh_per_gap = 2; ?"min mesh active";
+      #      override_mesh_size = min_gap/mesh_per_gap;            
+       #     }
+        
+        FDTD_simulation_span = 400e-9;
+        #TimeMonitor
+        time_corner_monitor_margin = FDTD_simulation_span/2;
+        #Mesh
+        mesh_region_margin=12*override_mesh_size;
+        FDTD_simulation_margin=8*override_mesh_size+FDTD_simulation_span;
+        TFSF_margin=8*override_mesh_size;
+        abs_monitor_margin=4*override_mesh_size;
+        scat_monitor_margin=12*override_mesh_size;
+        normal_DFT_monitor_margin=12*override_mesh_size;      
+    
+        #Config
+        Create_Config;
+        select("tfsf_source"); setview("extent");       
+
+        #Absorption and Scatering Analysis Monitors
+        monitor_margin = abs_monitor_margin;
+        group_name="::model::abs";
+        Create_analysis_monitor_group;
+        # simplify variable names by removing spaces
+        monitor_margin = scat_monitor_margin;
+        group_name="::model::scat";
+        Create_analysis_monitor_group;
+        
+        #AddJob
+        filename{i}="_Sweep_"+Job_csv_file+"_k"+injection_axis+"_"+num2str(i);  # set filename. i could be a loop counter variable.
+        if(do_save_design==true) { 
+            print(
+            "i="+num2str(i)+
+            "\n"+"file="+filename{i}+
+            "\nJob_csv_file="+Job_csv_file+
+            "\nsweepVal="+num2str(i)+""); 
+            sweepfolder=Job_csv_file;
+            system('IF not exist '+sweepfolder+' mkdir '+sweepfolder+'');   #sweepfolder
+            cd(sweepfolder);system('IF not exist '+num2str(runversion)+'_img mkdir '+num2str(runversion)+'_img');cd("../");
+            view="XY"; exportview(sweepfolder+"/"+num2str(runversion)+"_img"+"/"+num2str(i)+"_"+view+"_view.png",view);
+
+            save(sweepfolder+"/"+filename{i});
+            cd("../");
+        }
+    }
+}
+
+if(do_run_design==true) { 
+	for(i=NumSweeps(1):NumSweeps(end)) {
+		addjob(filename{i});
+	}
+   ?listjobs;
+   runjobs;
+   #clearjobs;
+   #?pwd;
+} 
+# load each simulation and do required analysis
+if (do_analysis_design==true) {
+    #Reading Simuation Results
+    plt_lgnd = cell(length(filename));
+    lambda = cell(length(filename));
+    sigmaabs = cell(length(filename));
+    sigmascat  = cell(length(filename));
+    sigmatot = cell(length(filename));
+    filename=cell(length(filename));
+    for (ji=NumSweeps(1):NumSweeps(end)){
+        filename{ji}="_Sweep_"+Job_csv_file+"_k"+injection_axis+"_"+num2str(ji);
+        #filename{i}="_Sweep_"+Job_csv_file+"_"+num2str(i);
+        load(sweepfolder+"/"+filename{ji});
+        cd("../");
+        print(
+            "i="+num2str(ji)+
+            "\n"+"file="+filename{ji}+
+            "\nJob_csv_file="+Job_csv_file+
+            "\nsweepVal="+num2str(sweepVal(ji))+"nm");  
+            
+        if(getresult("FDTD","status")==0){
+            ?"====>>> ji="+num2str(ji)+" Run: ";
+            #run; # in case simulation is not done, do it.
+        }
+        if (getresult("FDTD","status")!=0) {
+            # Cross section analysis
+            ?"  Calculating scattering and absorption cross sections";
+            # get sigma and particle radius
+            #_Create_analysis;
+            abs_CS=CS_analysis("abs");
+            scat_CS=CS_analysis("scat");
+            lambda{ji} = abs_CS.lambda;
+            sigmaabs{ji} = abs_CS.sigma*1e12;
+            sigmascat{ji} = scat_CS.sigma*1e12;
+            sigmatot{ji}= sigmaabs{ji} +sigmascat{ji};
+            
+             # Plot results
+            plot(lambda{ji}*1e9,sigmascat{ji});
+            holdon;
+        }
+    }
+        for(ij=NumSweeps(1):NumSweeps(end)){
+            #num2str(sweepVal(ij));
+            plt_lgnd{ij}=Job_csv_file+"="+num2str(sweepVal(ij))+"nm";
+        }  
+        legend(plt_lgnd);
+        plt_title="Scat_CS"+"_k"+injection_axis+"_radius="+num2str(NP_radius*1e9)+"nm-Sweep="+Job_csv_file;
+        setplot("title",plt_title);
+        setplot("x label","λ (nm)");
+        setplot("y label","σ - Scatering (CS)");
+        setplot("legend position",15);   #add a title to the figure
+        selectfigure(1);
+        exportfigure(sweepfolder+"/"+plt_title+".jpg");
+        exportfigure(sweepfolder+"/"+plt_title+"_hd.png", 1920, 1080);
+        holdoff;
+        matlabsave(sweepfolder+"/"+plt_title+"_toPlot.mat",
+        injection_axis,NP_radius,plt_lgnd,lambda,sweepVal,sigmaabs,sigmascat,sigmatot);
+
+}

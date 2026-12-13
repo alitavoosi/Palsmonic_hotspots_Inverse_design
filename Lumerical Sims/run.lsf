@@ -1,0 +1,12 @@
+clc; clear; 
+Job_csv_file="3000ta_2_circles_with_gaps_exp";
+cd(Job_csv_file);
+for (i=1001:1240){
+    fname="_Sweep_"+Job_csv_file+"_kz_"+num2str(i);
+    addjob(fname);
+}
+
+?listjobs;
+#runjobs;
+#clearjobs;
+cd("../");

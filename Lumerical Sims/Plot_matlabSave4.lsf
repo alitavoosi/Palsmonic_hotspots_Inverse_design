@@ -1,0 +1,144 @@
+# USER PARAMETERS
+clc; clear; closeall;
+
+group_name="::model::NPs";
+name_prefix = "NPs_";
+
+#cd("../");
+runversion=1;
+N = 2; # desired number of particles
+filecsv="1500ta_2_circles_with_gaps_exp";
+folder = pwd+"/"+filecsv;
+resultfolder="results";
+
+# numeric arrays (preallocated)
+M=1500; # number of .fsp files we are reading
+mpoints=80;
+fullpath = cell(M);
+result_points = zeros(M, N*3); # 3 parameters : x , y, r for N particles
+result_analysis_lambda = zeros(M, mpoints); # number of monitor frequency points 100
+result_analysis_scat = zeros(M, mpoints);
+result_analysis_abs = zeros(M, mpoints);
+plt_lgnd=cell(M);
+
+#--------helper functions------
+function mk_dir(folder, resultfolder) {
+cd(folder); system('IF not exist '+resultfolder+' mkdir '+resultfolder+'');  cd("../");
+}
+function save_figure(folder, resultfolder, filecsv, ith, plot_legend, X_res, Y_res ) {
+            legend(plot_legend);
+            plt_title="Scat_CS";
+            setplot("title",plt_title);
+            setplot("x label","λ (nm)");
+            setplot("y label","Scatering (CS)");
+            setplot("legend position",15);   #add a title to the figure
+            #+num2str(runversion)
+            exportfigure(folder+"/"+resultfolder+"/"+""+num2str(ith)+"_"+filecsv+".jpg", X_res, Y_res);
+        }
+function get_data(N, group_name, name_prefix){
+    x_list = zeros(1,N);
+    y_list = zeros(1,N);
+    r_list = zeros(1,N); 
+    for (i = 1:N){
+        name = group_name+"::"+name_prefix;
+        select(name+num2str(i));
+        x_list(i)=get("x");
+        y_list(i)=get("y");
+        r_list(i)=get("radius");
+    }
+    return [x_list, y_list, r_list];
+}
+
+#-analysis
+
+function get_analysis(ij, atype){
+    if (getresult("FDTD","status")!=0) {
+        # Cross section analysis
+        #? "Calculating " + atype ;#+ " scattering and absorption cross sections";
+        # get sigma and particle radius
+        Create_analysis;
+        abs_CS=CS_analysis("abs");
+        scat_CS=CS_analysis("scat");
+        lambda = abs_CS.lambda;
+        sigmaabs = abs_CS.sigma*1e18; #/nm^2
+        sigmascat = scat_CS.sigma*1e18; #/nm^2
+        
+         # Plot results
+        #plot(lambda*1e9,sigmascat);
+        #holdon;
+        #?"see:"+[lambda*1e9; sigmaabs; sigmascat];
+        if(atype=="lambda"){return lambda*1e9;}
+        else if(atype=="abs"){return sigmaabs;}
+        else if(atype=="scat"){return sigmascat;}
+        else { ?"No return!"; }#return [lambda*1e9; sigmaabs; sigmascat]; }
+    }
+    else {
+        ?"Run it - file get analysis filaed!"+num2str(ij);
+    }
+}
+#---Main
+start_i=1; #for test more than 1
+for (i=start_i:M){
+    ?"Loaded: "+num2str(i);
+    fname="_Sweep_"+filecsv+"_kz_"+num2str(i);
+    fullpath{i}=folder+"/"+fname+".fsp";
+    if (fileexists(fullpath{i})) {
+        #?"File exists! ==>"+fullpath(i);
+        load(fullpath{i}); 
+           if (getresult("FDTD","status")==0) {
+            ?"====>>> ji="+num2str(i)+" Run: "; cd("../");
+            #M=M-1;
+            run; # in case simulation is not done, do it.
+            }       
+            if (getresult("FDTD","status") != 0) {
+                if (i==start_i){mk_dir(folder, num2str(runversion)+'_single_spectrum_'+resultfolder);}
+                select("tfsf_source"); setview("extent");       
+                view="XY"; #
+                exportview(folder+"/"+num2str(runversion)+"_single_spectrum_"+resultfolder+"/"+num2str(i)+"_"+view+"_view.png",view); 
+                result_points(i,:)=get_data(N, group_name, name_prefix);
+                result_analysis_lambda(i,:) = get_analysis(i,"lambda");
+                result_analysis_scat(i,:) = get_analysis(i,"scat");
+                result_analysis_abs(i,:) = get_analysis(i,"abs");
+                ?plt_lgnd{i}="fsp="+num2str(i)+"   "+num2str(result_points(i,:)*1e9);     
+            }
+    } else {
+        ?"File does NOT exist! -->"+fullpath{i};
+        M=M-1;
+    }
+}
+#define after for end
+final_points=zeros(M,3*N);
+final_plot_legends=cell(M);
+final_lambda = zeros(M, mpoints);
+final_scat = zeros(M, mpoints);
+final_abs = zeros(M, mpoints);
+
+for(i=start_i:M) {    
+    final_plot_legends{i} = plt_lgnd{i}; 
+    final_points(i,:)=result_points(i,:);
+    final_lambda(i,:) = result_analysis_lambda(i,:);
+    final_scat(i,:) =result_analysis_scat(i,:);
+    final_abs(i,:) =result_analysis_abs(i,:);
+    }
+    
+     
+for(i=start_i:M) {
+    print("Plot:"+ num2str(i));
+    plot(result_analysis_lambda(i,:), result_analysis_scat(i,:),"x","y","title","plot type=line, color=red, pen=-, linewidth=3");
+    if (i==start_i){mk_dir(folder, num2str(runversion)+'_single_spectrum_'+resultfolder);}    
+    save_figure(folder, num2str(runversion)+"_single_spectrum_"+resultfolder, filecsv, i, plt_lgnd{i}, 800, 600); 
+    closeall;
+}
+
+mk_dir(folder, resultfolder);
+matlabsave(folder+"/"+resultfolder+"/"+num2str(runversion)+"_Lumerical_data.mat",
+final_points, final_plot_legends, final_lambda, final_scat, final_abs);
+#injection_axis,particle_size,plt_lgnd,lambda,sweepVal,sigmaabs,sigmascat,sigmatot);
+   
+for(i=start_i:M) {  
+        plot(final_lambda(i,:), final_scat(i,:)); holdon;
+}
+save_figure(folder, resultfolder, filecsv, runversion, final_plot_legends, 1080, 900); 
+holdoff; closeall;
+
+

@@ -1,0 +1,185 @@
+# simplify variable names by removing spaces
+#group_name="::model::abs";
+
+x_margin_dftmonitor_analysis = monitor_margin;
+y_margin_dftmonitor_analysis = monitor_margin;
+z_margin_dftmonitor_analysis = monitor_margin;
+
+# add X monitors
+adddftmonitor;
+set("name","x1");
+select("x1");
+addtogroup(group_name);
+set("monitor type",5); #"2D X-normal");
+set("x", xmin - x_margin_dftmonitor_analysis);
+set("y",0);
+set("z",0);
+#set("x min", xmin - x_margin_dftmonitor_analysis);
+#set("x max", xmax + x_margin_dftmonitor_analysis);
+set("y min", ymin - y_margin_dftmonitor_analysis);
+set("y max", ymax + y_margin_dftmonitor_analysis);
+set("z min", zmin - z_margin_dftmonitor_analysis);
+set("z max", zmax + z_margin_dftmonitor_analysis);
+
+# only record net power transmission, not field components
+set("output power",1);
+set("output Ex",0);
+set("output Ey",0);
+set("output Ez",0);
+set("output Hx",0);
+set("output Hy",0);
+set("output Hz",0);
+set("output Px",0);
+set("output Py",0);
+set("output Pz",0);
+set("override global monitor settings", 1);
+set("frequency points", monitor_frequency_points);
+
+adddftmonitor;
+set("name","x2");
+select("x2");
+addtogroup(group_name);
+set("monitor type",5); #"2D X-normal");
+set("x", xmax + x_margin_dftmonitor_analysis);
+set("y",0);
+set("z",0);
+#set("x min", xmin - x_margin_dftmonitor_analysis);
+#set("x max", xmax + x_margin_dftmonitor_analysis);
+set("y min", ymin - y_margin_dftmonitor_analysis);
+set("y max", ymax + y_margin_dftmonitor_analysis);
+set("z min", zmin - z_margin_dftmonitor_analysis);
+set("z max", zmax + z_margin_dftmonitor_analysis);
+
+# only record net power transmission, not field components
+set("output power",1);
+set("output Ex",0);
+set("output Ey",0);
+set("output Ez",0);
+set("output Hx",0);
+set("output Hy",0);
+set("output Hz",0);
+set("output Px",0);
+set("output Py",0);
+set("output Pz",0);
+set("override global monitor settings", 1);
+set("frequency points", monitor_frequency_points);
+
+# add Y monitors
+adddftmonitor;
+set("name","y1");
+select("y1");
+addtogroup(group_name);
+set("monitor type",6); #"2D Y-normal");
+set("y", ymin - y_margin_dftmonitor_analysis);
+set("x",0);
+set("z",0);
+set("x min", xmin - x_margin_dftmonitor_analysis);
+set("x max", xmax + x_margin_dftmonitor_analysis);
+#set("y min", ymin - y_margin_dftmonitor_analysis);
+#set("y max", ymax + y_margin_dftmonitor_analysis);
+set("z min", zmin - z_margin_dftmonitor_analysis);
+set("z max", zmax + z_margin_dftmonitor_analysis);
+
+# only record net power transmission, not field components
+set("output power",1);
+set("output Ex",0);
+set("output Ey",0);
+set("output Ez",0);
+set("output Hx",0);
+set("output Hy",0);
+set("output Hz",0);
+set("output Px",0);
+set("output Py",0);
+set("output Pz",0);
+set("override global monitor settings", 1);
+set("frequency points", monitor_frequency_points);
+
+adddftmonitor;
+set("name","y2");
+select("y2");
+addtogroup(group_name);
+set("monitor type",6); #"2D Y-normal");
+set("y", ymax + y_margin_dftmonitor_analysis);
+set("x",0);
+set("z",0);
+set("x min", xmin - x_margin_dftmonitor_analysis);
+set("x max", xmax + x_margin_dftmonitor_analysis);
+#set("y min", ymin - y_margin_dftmonitor_analysis);
+#set("y max", ymax + y_margin_dftmonitor_analysis);
+set("z min", zmin - z_margin_dftmonitor_analysis);
+set("z max", zmax + z_margin_dftmonitor_analysis);
+
+# only record net power transmission, not field components
+set("output power",1);
+set("output Ex",0);
+set("output Ey",0);
+set("output Ez",0);
+set("output Hx",0);
+set("output Hy",0);
+set("output Hz",0);
+set("output Px",0);
+set("output Py",0);
+set("output Pz",0);
+set("override global monitor settings", 1);
+set("frequency points", monitor_frequency_points);
+
+# add Z monitors
+adddftmonitor;
+set("name","z1");
+select("z1");
+addtogroup(group_name);
+set("monitor type",7); #"2D Z-normal");
+set("simulation type","3D");  # only include in 3D simulations
+set("z", zmin - z_margin_dftmonitor_analysis);
+set("x",0);
+set("y",0);
+set("x min", xmin - x_margin_dftmonitor_analysis);
+set("x max", xmax + x_margin_dftmonitor_analysis);
+set("y min", ymin - y_margin_dftmonitor_analysis);
+set("y max", ymax + y_margin_dftmonitor_analysis);
+#set("z min", zmin - z_margin_dftmonitor_analysis);
+#set("z max", zmax + z_margin_dftmonitor_analysis);
+
+# only record net power transmission, not field components
+set("output power",1);
+set("output Ex",0);
+set("output Ey",0);
+set("output Ez",0);
+set("output Hx",0);
+set("output Hy",0);
+set("output Hz",0);
+set("output Px",0);
+set("output Py",0);
+set("output Pz",0);
+set("override global monitor settings", 1);
+set("frequency points", monitor_frequency_points);
+
+adddftmonitor;
+set("name","z2");
+select("z2");
+addtogroup(group_name);
+set("monitor type",7); #"2D Z-normal");
+set("simulation type","3D");  # only include in 3D simulations
+set("z", zmax + z_margin_dftmonitor_analysis);
+set("x",0);
+set("y",0);
+set("x min", xmin - x_margin_dftmonitor_analysis);
+set("x max", xmax + x_margin_dftmonitor_analysis);
+set("y min", ymin - y_margin_dftmonitor_analysis);
+set("y max", ymax + y_margin_dftmonitor_analysis);
+#set("z min", zmin - z_margin_dftmonitor_analysis);
+#set("z max", zmax + z_margin_dftmonitor_analysis);
+
+# only record net power transmission, not field components
+set("output power",1);
+set("output Ex",0);
+set("output Ey",0);
+set("output Ez",0);
+set("output Hx",0);
+set("output Hy",0);
+set("output Hz",0);
+set("output Px",0);
+set("output Py",0);
+set("output Pz",0);
+set("override global monitor settings", 1);
+set("frequency points", monitor_frequency_points);

@@ -1,0 +1,70 @@
+#clear; clc; closeall; deleteall;
+#Job_csv_file="1000ta_2_circles_with_gaps_exp";
+#R = readdata(Job_csv_file+".csv");
+#i=3;
+
+mat = "Au (Gold) - Johnson and Christy";
+group_name = "::model::NPs";
+name_prefix='NPs';
+
+function add_NP(group_name, name_prefix, mat, j_th, Cx, Cy, r){
+    addsphere;
+    set("x",Cx);
+    set("y",Cy);
+    set("z",0);
+    set("radius",r);
+    set("material",mat);
+    set("override mesh order from material database",1);
+    set("mesh order", 2);
+    set("name",name_prefix+"_"+num2str(j_th));
+    select(name_prefix+"_"+num2str(j_th));
+    addtogroup(group_name);
+}
+
+id   = R(i,1);
+N    = R(i,2);
+xmin = R(i,3)*1e-9;
+xmax = R(i,4)*1e-9;
+ymin = R(i,5)*1e-9;
+ymax = R(i,6)*1e-9;
+
+r = zeros(length(R(:,2)),R(i,2));
+cx = zeros(length(R(:,2)),R(i,2));
+cy = zeros(length(R(:,2)),R(i,2));
+gap = zeros(length(R(:,2)), R(i,2)-1);
+
+for(j=1:N-1){
+        idgap=6+2+j+(j-1)+R(i,2)+R(i,2); #13 , 18, 
+        gap(i,j) = R(i,idgap)*1e-9; 
+        ?" idgap"+num2str(j)+" = "+ num2str(idgap)+
+         "  gap"+num2str(j)+" = "+ num2str(gap(i,j))+     
+         "";
+}
+for(j=1:R(i,2)){
+    #j=1;
+    idr = 6+j; # 7, 8
+    idcx= 6+j+(j-1)+R(i,2); #9 , 14, 
+    idcy= 6+1+j+(j-1)+R(i,2); #10 , 15, 
+    idgap=6+2+j+(j-1)+R(i,2)+R(i,2); #13 , 18, 
+    r (i,j) = R(i,idr)*1e-9;
+    cx(i,j) = R(i,idcx)*1e-9;
+    cy(i,j) = R(i,idcy)*1e-9;
+
+    ?" idr"+num2str(j)+" = "+ num2str(idr)+
+    " idcx"+num2str(j)+" = "+ num2str(idcx)+
+    " idcy"+num2str(j)+" = "+ num2str(idcy)+
+
+    " r"+num2str(j)+" = "+ num2str(r (i,j))+
+    "  cx"+num2str(j)+" = "+ num2str(cx (i,j))+
+    "  cy"+num2str(j)+" = "+ num2str(cy (i,j))+
+ 
+    "";
+    
+    add_NP(group_name, name_prefix, mat, j, cx(i,j), cy(i,j), r(i,j));
+}
+
+zmin = -max(r(i,:)); 
+zmax =  max(r(i,:)); 
+
+override_mesh = min([min(gap(i,:)) / 2, min(r(i,:) / 10)]); 
+?"mesh =" + num2str(override_mesh);

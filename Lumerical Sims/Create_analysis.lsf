@@ -1,0 +1,35 @@
+function CS_analysis(atype)
+{ 
+    atype=atype+"::";   
+    f=getdata(atype+"x2","f");               # get freqency data
+    dim = getdata(atype+"x2","dimension");   # dimension of simulation
+    
+    Px2 =   transmission(atype+"x2");
+    if(havedata(atype+"x1")){ Px1 =  -transmission(atype+"x1"); } else { Px1=Px2; }
+    
+    Py2 =   transmission(atype+"y2");
+    if(havedata(atype+"y1")){ Py1 =  -transmission(atype+"y1"); } else { Py1=Py2; }
+    
+    # include z monitors if 3D simulation
+    if (dim==3) {
+    Pz2 =   transmission(atype+"z2");
+    if(havedata(atype+"z1")){ Pz1 =  -transmission(atype+"z1"); } else { Pz1=Pz2; }
+    }  else {
+    Pz2 = 0; Pz1 = 0;
+    }
+    
+    # Total power flowing outwards. Units = W
+    Pscat = (Px1 + Px2 + Py1 + Py2 + Pz1 + Pz2)*sourcepower(f);
+    
+    # Calculate cross-section
+    cross_section = Pscat/sourceintensity(f);
+    
+    # Create dataset result
+    cs = matrixdataset("sigma");
+    cs.addparameter("lambda",c/f,"f",f);
+    cs.addattribute("sigma",cross_section);
+    cs.addattribute("Pscat",Pscat);
+    cs.addattribute("sourceintensity",sourceintensity(f));
+    cs.addattribute("sourcepower",sourcepower(f));
+    return cs;
+}
